@@ -71,8 +71,7 @@ t = int(input())
 for _ in range(t):
     solve()
     
-    
-   '''"def solve():
+'''def solve():
     x = input().strip()
     k = len(x)
     y = 10**k + 1
@@ -80,5 +79,5 @@ for _ in range(t):
 
 t = int(input())
 for _ in range(t):
-    solve()"'''
+    solve()'''
         
